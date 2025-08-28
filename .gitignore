@@ -1,0 +1,8 @@
+config.py
+__pycache__/
+.pytest_cache/
+*.xlsx
+*.csv
+**.DS_Store
+build/
+**.egg-info/
