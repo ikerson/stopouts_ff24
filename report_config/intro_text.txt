@@ -1,5 +1,7 @@
-This workbook contains detailed enrollment and retention reports for the program.
-Report generated on: 02-04-2025.
+This workbook contains the Fall 2024 (FF24) Student Retention Report.
+Report generated on: 08-29-2025.
 
 Contents:
-Each SQL file in the specified folder has been processed into its own sheet.
+This report identifies students from the Fall 2024 cohort who have not enrolled for Fall 2025.
+The data includes student demographics, contact information (phone and email), GPA, and academic standing.
+The list is available to assist in outreach efforts to encourage re-enrollment.
